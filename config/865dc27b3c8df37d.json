@@ -51,5 +51,6 @@
   "support_key": "e06ca7154733102c47f25ec4f5293ab88c8cbd53e1593bd77f367bf92e2dd310",
   "restore_key_services": true,
   "wallpaper_video": "paisaje.mp4",
-  "box_id": "865dc27b3c8df37d"
+  "box_id": "865dc27b3c8df37d",
+  "own_power_menu": true
 }
