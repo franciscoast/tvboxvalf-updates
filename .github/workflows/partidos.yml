@@ -1,0 +1,29 @@
+name: Partidos
+# Renueva partidos/partidos.json (calendario de futbol del launcher) cada 3 horas.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: partidos
+jobs:
+  partidos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Armar partidos.json
+        run: python scripts/partidos.py partidos/partidos.json 10
+      - name: Publicar si cambio
+        run: |
+          git config user.name "partidos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add partidos/partidos.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Partidos"
+          git pull -q --rebase
+          git push -q
