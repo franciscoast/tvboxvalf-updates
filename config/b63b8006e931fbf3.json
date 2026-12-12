@@ -54,5 +54,9 @@
   "box_id": "b63b8006e931fbf3",
   "app_labels": [
     "org.smarttube.stable=YouTube"
+  ],
+  "vpn_pause_apps": [
+    "tv.mxlmovies.app",
+    "tv.animxlplus.app"
   ]
 }

@@ -50,5 +50,9 @@
   "update_url": "https://raw.githubusercontent.com/franciscoast/tvboxvalf-updates/main/version.json",
   "support_key": "e06ca7154733102c47f25ec4f5293ab88c8cbd53e1593bd77f367bf92e2dd310",
   "perf_mode": "normal",
-  "box_id": "2bc43323188821cb"
+  "box_id": "2bc43323188821cb",
+  "vpn_pause_apps": [
+    "tv.mxlmovies.app",
+    "tv.animxlplus.app"
+  ]
 }

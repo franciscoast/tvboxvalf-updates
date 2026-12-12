@@ -53,5 +53,9 @@
   "wallpaper_video": "paisaje.mp4",
   "box_id": "865dc27b3c8df37d",
   "own_power_menu": true,
-  "wake_tailscale": true
+  "wake_tailscale": true,
+  "vpn_pause_apps": [
+    "tv.mxlmovies.app",
+    "tv.animxlplus.app"
+  ]
 }
