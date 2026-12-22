@@ -54,5 +54,12 @@
   "vpn_pause_apps": [
     "tv.mxlmovies.app",
     "tv.animxlplus.app"
-  ]
+  ],
+  "fast_sections": true,
+  "section_delay_ms": 60,
+  "sections_style": "v2",
+  "sections_columns": 4,
+  "sections_color": "azul",
+  "sections_tab": "pill",
+  "sections_icons": true
 }

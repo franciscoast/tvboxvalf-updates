@@ -54,5 +54,10 @@
   "vpn_pause_apps": [
     "tv.mxlmovies.app",
     "tv.animxlplus.app"
+  ],
+  "keep_disabled": [
+    "com.softwinner.update",
+    "com.softwinner.dragonbox",
+    "com.softwinner.agingdragonbox"
   ]
 }
