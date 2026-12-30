@@ -55,5 +55,10 @@
   ],
   "wallpaper_video": "paisaje.mp4",
   "restore_key_services": true,
-  "box_id": "64e20cfe455bad62"
+  "box_id": "64e20cfe455bad62",
+  "keep_disabled": [
+    "com.softwinner.update",
+    "com.softwinner.dragonbox",
+    "com.softwinner.agingdragonbox"
+  ]
 }
