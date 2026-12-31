@@ -56,5 +56,6 @@
   "vpn_pause_apps": [
     "tv.mxlmovies.app",
     "tv.animxlplus.app"
-  ]
+  ],
+  "block_ipv6": true
 }
